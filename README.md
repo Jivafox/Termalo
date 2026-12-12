@@ -2,6 +2,8 @@
 <h1 align="center">Termalo</h1>
 <p align="center">为终端 AI 工具准备的 macOS 终端 · A macOS terminal built for terminal AI tools</p>
 
+<p align="center"><img src="docs/hero.jpg" alt="Termalo" width="100%"></p>
+
 ## 简介
 
 Termalo 是一个 macOS 终端应用，给 Claude Code、Codex 这类在终端里运行的 AI 工具配了一个聊天式的输入框。
@@ -10,6 +12,17 @@ Termalo 是一个 macOS 终端应用，给 Claude Code、Codex 这类在终端�
 - **按项目管理终端**：一个项目下开多个终端，侧边栏里一眼看到谁在工作、谁在等你、谁做完了。
 - **项目共享记忆**：同一项目下的多个 AI 终端可以共享彼此的对话要点，Claude Code 和 Codex 之间也能互通。
 - **界面语言**：简体中文、繁體中文、English、日本語、한국어。
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/projects.jpg" alt=""><br><b>按项目管理终端</b><br>一个项目下开多个终端，谁在工作、谁在等你、谁做完了，一眼可见。<br><sub>Terminals grouped by project, with live status at a glance.</sub></td>
+<td width="50%" valign="top"><img src="docs/memory.jpg" alt=""><br><b>项目共享记忆</b><br>同一项目下的 AI 终端共享对话要点，Claude Code 与 Codex 互通。<br><sub>AI terminals in a project share what the others discussed.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/composer.jpg" alt=""><br><b>聊天式输入框</b><br>多行编辑、快捷指令、排队发送。<br><sub>A chat-style composer with snippets and a send queue.</sub></td>
+<td width="50%" valign="top"><img src="docs/themes.jpg" alt=""><br><b>外观与终端配色</b><br>深色、浅色或跟随系统，终端配色可单独选择。<br><sub>Light and dark appearance with selectable terminal colour schemes.</sub></td>
+</tr>
+</table>
 
 ## 下载安装
 
